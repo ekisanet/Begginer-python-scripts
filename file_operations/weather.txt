@@ -1,0 +1,2 @@
+Today is sunny.
+ Yesterday was windy in the same code.

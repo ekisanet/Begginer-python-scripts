@@ -1,0 +1,6 @@
+pass_keys=(3,5,7,8,9)
+single=(34)
+colors=('red','green','blue')
+print(colors )
+print(pass_keys[2])
+print(single)
